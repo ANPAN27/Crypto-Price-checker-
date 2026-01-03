@@ -61,3 +61,5 @@ npm run build
 - Prices update every 30 seconds automatically
 
 # Crypto-Price-checker-
+
+

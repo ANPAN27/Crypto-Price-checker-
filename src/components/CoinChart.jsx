@@ -186,3 +186,5 @@ const CoinChart = ({ coin, onClose }) => {
 
 export default CoinChart;
 
+
+

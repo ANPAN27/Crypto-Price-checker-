@@ -36,6 +36,13 @@ git push -u origin main
 
 Replace `YOUR_USERNAME` and `YOUR_REPO_NAME` with your actual GitHub username and repository name.
 
+**IMPORTANT: Authentication**
+- GitHub no longer accepts passwords for Git operations
+- When prompted for credentials:
+  - **Username:** Your GitHub username
+  - **Password:** Use a Personal Access Token (PAT) - see GITHUB_AUTH.md for instructions
+- Or use GitHub CLI: `gh auth login` then `gh repo create`
+
 ## Step 5: Enable GitHub Pages
 
 ### Option A: Using GitHub Actions (Recommended - Already Configured)

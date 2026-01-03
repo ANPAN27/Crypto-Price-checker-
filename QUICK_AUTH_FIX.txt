@@ -1,0 +1,31 @@
+QUICK FIX FOR GITHUB AUTHENTICATION
+====================================
+
+GitHub no longer accepts passwords. You need a Personal Access Token.
+
+STEP 1: Create Token (2 minutes)
+---------------------------------
+1. Go to: https://github.com/settings/tokens
+2. Click "Generate new token" → "Generate new token (classic)"
+3. Name: "My DApp Token"
+4. Expiration: Choose 30/60/90 days (or no expiration)
+5. Check the "repo" checkbox
+6. Click "Generate token" (bottom of page)
+7. COPY THE TOKEN (you won't see it again!)
+
+STEP 2: Use the Token
+----------------------
+When Git asks for credentials:
+- Username: Your GitHub username
+- Password: Paste the token (NOT your GitHub password)
+
+That's it! Your push should work now.
+
+ALTERNATIVE: Use GitHub Desktop (Easier)
+-----------------------------------------
+Download GitHub Desktop from: https://desktop.github.com/
+- It handles authentication automatically
+- Just sign in and push!
+
+
+
