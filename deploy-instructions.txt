@@ -1,0 +1,47 @@
+DEPLOYMENT INSTRUCTIONS FOR CRYPTO DAPP
+========================================
+
+STEP 1: Install Git
+-------------------
+1. Download Git from: https://git-scm.com/download/win
+2. Install with default settings
+3. Restart your terminal/IDE
+
+STEP 2: Initialize Git Repository
+----------------------------------
+Open PowerShell or Command Prompt in your project folder and run:
+
+git init
+git add .
+git commit -m "Initial commit: Crypto DApp"
+
+STEP 3: Create GitHub Repository
+---------------------------------
+1. Go to https://github.com/new
+2. Create a new repository (name it something like "crypto-dapp")
+3. DO NOT initialize with README, .gitignore, or license
+4. Copy the repository URL (e.g., https://github.com/YOUR_USERNAME/crypto-dapp.git)
+
+STEP 4: Push to GitHub
+-----------------------
+Replace YOUR_USERNAME and YOUR_REPO_NAME with your actual values:
+
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git branch -M main
+git push -u origin main
+
+STEP 5: Enable GitHub Pages
+----------------------------
+1. Go to your repository on GitHub
+2. Click "Settings" tab
+3. Click "Pages" in the left sidebar
+4. Under "Source", select "GitHub Actions"
+5. Save the settings
+
+STEP 6: Access Your DApp
+-------------------------
+After deployment completes (check the Actions tab), your DApp will be available at:
+https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/
+
+Note: First deployment may take 2-5 minutes.
+
